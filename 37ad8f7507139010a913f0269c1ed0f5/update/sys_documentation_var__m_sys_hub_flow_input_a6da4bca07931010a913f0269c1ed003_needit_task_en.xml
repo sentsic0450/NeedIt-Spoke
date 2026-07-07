@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="needit_task" label="NeedIt task" language="en" table="var__m_sys_hub_flow_input_a6da4bca07931010a913f0269c1ed003">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>needit_task</element>
+            <help/>
+            <hint/>
+            <label>NeedIt task</label>
+            <language>en</language>
+            <name>var__m_sys_hub_flow_input_a6da4bca07931010a913f0269c1ed003</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2020-09-18 16:27:48</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>NeedIt task</sys_name>
+            <sys_package display_value="NeedIt Spoke" source="x_140269_needit_sp">37ad8f7507139010a913f0269c1ed0f5</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="NeedIt Spoke">37ad8f7507139010a913f0269c1ed0f5</sys_scope>
+            <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_a6da4bca07931010a913f0269c1ed003_needit_task_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2020-09-18 16:27:48</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
